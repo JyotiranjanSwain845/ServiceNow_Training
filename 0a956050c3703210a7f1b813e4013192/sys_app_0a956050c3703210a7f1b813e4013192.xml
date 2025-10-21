@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app">
+    <sys_app action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <can_edit_in_studio>true</can_edit_in_studio>
+        <enforce_license>none</enforce_license>
+        <guided_setup_guid/>
+        <hide_on_ui>false</hide_on_ui>
+        <ide_created>SNS</ide_created>
+        <installed_as_dependency>false</installed_as_dependency>
+        <js_level>es_latest</js_level>
+        <licensable>true</licensable>
+        <license/>
+        <license_category>none</license_category>
+        <license_definition/>
+        <license_model>none</license_model>
+        <logo>5f956050c3703210a7f1b813e40131fd</logo>
+        <menu/>
+        <name>Training Content Management</name>
+        <package_json/>
+        <private>false</private>
+        <restrict_table_access>false</restrict_table_access>
+        <runtime_access_tracking>permissive</runtime_access_tracking>
+        <scope>x_1849696_traini_0</scope>
+        <scoped_administration>false</scoped_administration>
+        <short_description>demo app as a part of project #2</short_description>
+        <source>x_1849696_traini_0</source>
+        <store_correlation_id/>
+        <store_url/>
+        <subscription_entitlement/>
+        <sys_class_name>sys_app</sys_class_name>
+        <sys_code/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-20 21:10:58</sys_created_on>
+        <sys_id>0a956050c3703210a7f1b813e4013192</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-20 21:11:03</sys_updated_on>
+        <template/>
+        <trackable>true</trackable>
+        <uninstall_blocked>false</uninstall_blocked>
+        <user_role/>
+        <vendor/>
+        <vendor_prefix/>
+        <version>1.0.0</version>
+    </sys_app>
+    <sys_translated_text action="delete_multiple" query="documentkey=0a956050c3703210a7f1b813e4013192"/>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <file_name>TrainingLogo.png</file_name>
+        <hash>a6ee306ee7952f82f43b20f2cc99581241ec4cba1d185eb6bc399ae842b481c3</hash>
+        <image_height>148</image_height>
+        <image_width>175</image_width>
+        <size_bytes>1304</size_bytes>
+        <size_compressed>1327</size_compressed>
+        <state>available</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-20 21:11:03</sys_created_on>
+        <sys_id>5f956050c3703210a7f1b813e40131fd</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-20 21:11:03</sys_updated_on>
+        <table_name>sys_app</table_name>
+        <table_sys_id>0a956050c3703210a7f1b813e4013192</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="TrainingLogo.png" sys_id="5f956050c3703210a7f1b813e40131fd">5f956050c3703210a7f1b813e40131fd</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-20 21:11:03</sys_created_on>
+        <sys_id>9f956050c3703210a7f1b813e40131fd</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>ARgF5/qJUE5HDQoaCgAAAA1JSERSAAAArwAAAJQIAwAAANLxiSkAAAC9UExURf///wAAANRvPdJoL1dXV87OzkBAQPfn4s9aD97e3uGghv359yUlJe/v7/b29nx8fPTd1Ofn562trdNsN9d7UZ+fn2JiYsTExMRnOZaWlvrv62EzHMtrO//18TU1NbOzs991QYVGJk9PTywsLG5ubomJiXg/IhsbGw8PD96WeeSqk85RANZ2SZ5TLrdgNVUtGL5xTRclKUEiE5FKJZZbQSARCRYLBiwXDWw3G3hNOzUcD8ZhK3ExDxsAAefY0oERhH4AAAQWSURBVHic7Znpdpw2GIZhIiYhQaKQaDC2g2yWzrSNJ0ndpul6/5cVFklsYjbjM9Oc9/ljBj5JDx/awJYFAAAAAAAAAAAAAAAAAAAAAAAAAADAd8ibfZxbsM/1T6938/P7cyv2ePnLi918uD63Yo+XrxY7efvuO/WNJFPXmdNcd9gz+N5JjvBd2zXrqeuUNAFLd37f2/uGh9vDfb1GxzuH71VTtX0DX/ie6HvO8XaKbyyZus7C5jqnz+j7v1gvrrYP0vfjdrv9dE3dhjox0UrU5VgU54SkeezIimSQ2x7VC4PIU+IH1VGgTwfdCkVO0iLQPsInhPhCPgROhr3H4PvV7vKZhvKofNRRZtu87Iti2YngtZj6ZVmpPAotWqiQsows4rlWrgOCuA2o7nmlK12WeagaPsD3x55von25JZpWorQXYa+qbLTzgxxYtogSFZE53fHmqwBHB9RefNOtNS7U+RN9Q6fRDu0hxOibZm0EN/kSrw0omnSOeIJv0TytsLBHuCbfLj4z+PaasRx5e5vufR7vm9HBfYeW7GXrNj35Pt98n29myTRk5djTGVkf4rt9vJfhv94/Pv7GRr5BOXTWRRhFQo2c1Oy79NW4XJl900IFZExmoRp5rlx84iga7j5N8+/drazkZnH39t37gW9ZYWSrGUiJUYPvJqQs2uzyLQOctUqrHHv1dOl1jvf79te3rm+ybCdci1HKlG9g8A2rTCU7fCsdJsslPV/Zgw2L5TG+hLfzuhvxvB0XRl9xjG9G0/Yu2Sz59duV3ym6C8Yc+c3U2bzssUIGBE/y5bpQsbb7zOGrmiGhL6tPx7qn+DK9vGXqaA7f0TS3Me08T/BVs2MaRnROX9buHirWxlft430d2QKpetecvhbjHd3RzuxUX1VpPa/N6ivKyXqdZCXdmegI398fbke+TLbmuXP7clVoF+bvD19kjX/cfP2TDnzVGlzlN5rRt1kKV8Jx3WD6G5D5+85HW5MNfVVryzgmal6bw1cO402WLJcpyeMj+u/ivvVN6ET/7TKHr3puLfGh68Xi6q9pX8cbVWwn7mzrW5fMOdB3sf2iywx9rbitsMh0xU/09fR+fZCHoe/E9+q///l36Kt3S0o4E+ohbsQeX0LVfmYyv25/SzJoU/Hmh0n+c2pY0Px12t5EeZ7nfrX+UHnNteRB+QTdTjzT1/Vp1gvQ5ZphkQw6W/q0ryvPR/MuaztRyOPCz4l8LsnUunEA9KCy9LSMyM5QH7PyTSAImt5zofmlcib3mVwqGJO/z+s1iVp5soKHQoRxM5A3k/8OOTemd/xyvrzU9Fo0NehOfpy9BMQq6b5meal/oWNN4wrOC78i5uHoS8mFwirOLQEAAAAAAAAAAAAAAAAAAAAAAAAAAMDz8g2Rhmrsnny+swAAAABJRU5ErkJggipF4OAYBQAA</data>
+        <length>1756</length>
+        <position>1</position>
+        <sys_attachment display_value="TrainingLogo.png" sys_id="5f956050c3703210a7f1b813e40131fd">5f956050c3703210a7f1b813e40131fd</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-20 21:11:03</sys_created_on>
+        <sys_id>53956050c3703210a7f1b813e40131fe</sys_id>
+    </sys_attachment_doc>
+</record_update>
